@@ -1,0 +1,43 @@
+#tab{
+    text-align: center;
+    width: 400px;
+    margin: auto;
+    margin-right:300px ;
+}
+#input{
+    text-align: center;
+    justify-content: space-evenly;
+}
+.inputt{
+    margin:10px;
+    padding-top: 30px;
+    margin-left:5px ;
+
+}
+ul {
+    list-style-type: none;
+}
+.head{
+    background-image: url(https://i.pinimg.com/webp/1200x/f7/14/85/f71485546309b4ba5360a2574b9236c9.webp);
+    height: 100px;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content:center ;
+}
+.bg{
+    background-color: rgb(225 197 184);
+    height: 350px;
+    width: 900px;
+    text-align: center;
+    margin-left: 120px;
+    border: 1px solid black;
+    
+}
+.icon{
+    padding-top: 10px;
+    width: 60px;
+}
+.on{
+    padding-bottom: 10px;
+}

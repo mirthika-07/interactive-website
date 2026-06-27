@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="head">
+        <div class="icon">
+            <img src="/To-Do-List/images/todo.jpg" style="width: 60px;">
+        </div>
+        <div class="on">
+            <center>
+                <h1>To-Do-List</h1>
+                <h3>First things first.</h3>
+            </center>
+        </div>
+        
+
+    </div>
+    <hr>
+    <div class="bg">
+        <div class="inputt">
+            <center>
+                <h4 style="display: inline;">Task :  </h4><input id="input" placeholder="Enter Your Task"> <button id="include" onclick="Upload()">Add</button>
+            </center>
+        </div>
+        <table id="tab">
+            <tr>
+                <td>
+                    <ul class="ttt">
+                        <li style="color:rgb(6 40 70);"><h4>Tasks To Do:</h4></li>
+                    </ul>
+                </td> 
+                <td><button style="color:rgb(6 40 70);">Completed</button></td>
+            </tr>
+        </table>
+    </div>
+    <center><p>© 2026 To-Do-List-Mirthika</p></center>
+
+    <script>
+        var i=document.getElementById("input")
+        var t=document.getElementById("tab")
+        function Upload()
+        {
+            var n =document.createElement("tr")
+            n.innerHTML="<td><ul><li>"+i.value+"</li></ul></td> <td><button onclick='erase(event)'>Delete</button></td>"
+            console.log(n)
+            t.append(n)
+        }
+        function erase(event)
+        {
+            event.target.parentElement.parentElement.remove()
+        }
+
+    </script>
+
+        
+</body>
+</html>
